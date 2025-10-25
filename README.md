@@ -1,5 +1,7 @@
 # Personalized Information Retrieval
 
+This is the repository for the coding project for the course of Information Retrieval and Recommender Systems, third year of the Bachelor of Science in Artificial Intelligence (a.y. 2024/2025). The project has been developed by Nicolò Cappa, Alessandro Longato, and Emirhan Kayar.
+
 ## Project Overview
 This project develops a **personalized search engine** for retrieving relevant answers from the **SE-PQA dataset**, a community question-answering (CQA) resource. The goal is to enhance **search results** through personalization, leveraging **user-specific features** such as preferences and contextual data.
 
